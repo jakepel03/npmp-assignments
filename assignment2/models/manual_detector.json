@@ -1,0 +1,17 @@
+{
+  "gene_mask": [1, 1],
+  "genes": {
+    "dA": ["OR", ["ACTIVATE", "qA"], ["AND", ["ACTIVATE", "A"], ["ACTIVATE", "qcB"]]],
+    "dB": ["OR", ["ACTIVATE", "qB"], ["AND", ["ACTIVATE", "B"], ["ACTIVATE", "qcA"]]],
+    "X1": ["AND", ["ACTIVATE", "qA"], ["ACTIVATE", "B"]],
+    "X2": ["AND", ["ACTIVATE", "qB"], ["ACTIVATE", "A"]],
+    "dDone": ["OR", ["ACTIVATE", "qDone"], ["OR", ["ACTIVATE", "X1"], ["ACTIVATE", "X2"]]]
+  },
+  "parameters": {
+    "drive": 3.0,
+    "gateTime": 100.0,
+    "K_input": 0.5,
+    "K_activation": 1.0,
+    "K_repression": 1.0
+  }
+}

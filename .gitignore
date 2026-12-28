@@ -15,3 +15,14 @@ __pycache__/
 # nastavitve urejevalnikov
 .vscode/
 .idea/
+
+# Seminar 1: arhiv za oddajo
+assignment1/Skupina21.zip
+
+# Seminar 2: gradivo predmeta in članki (avtorske pravice, velikost)
+assignment2/docs/zbirke_prejsnja_leta/
+assignment2/docs/papers/
+assignment2/docs/NPMP_bio_modeliranje.pdf
+
+# Seminar 2: rezultati ponovnih zagonov
+assignment2/runs/

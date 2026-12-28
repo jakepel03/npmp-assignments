@@ -1,0 +1,28 @@
+// Roquet et al. (2016), Fig. 3. Fractions in each DNA register state.
+// A represents ATc, B represents Ara. Simulate 0 to 18000 seconds.
+model *dna_detector()
+  // Two input slots in seconds. Defaults give A, then B, then silence.
+  // Change (A1,B1) and (A2,B2) to (1,0), (0,1) or (0,0).
+  A1 = 1; B1 = 0; A2 = 0; B2 = 1;
+  start1 = 1000; start2 = 7000; width = 1800;
+  A = 0; B = 0;
+  at (time >= start1): A = A1, B = B1;
+  at (time >= start1 + width): A = 0, B = 0;
+  at (time >= start2): A = A2, B = B2;
+  at (time >= start2 + width): A = 0, B = 0;
+
+  // The graph is from the paper. First-order kinetics and k are illustrative.
+  species S1, S2, S3, S4, S5;
+  S1 = 1; S2 = 0; S3 = 0; S4 = 0; S5 = 0;
+  k = 0.004;  // per second at unit input
+  firstA: S1 -> S2; k*A*S1;
+  firstB: S1 -> S3; k*B*S1;
+  thenB:  S2 -> S4; k*B*S2;
+  thenA:  S3 -> S5; k*A*S3;
+
+  // Fig. 6E ideal reporter logic, ordered as green, red, blue.
+  green := S4 + S5;
+  red   := S1 + S3 + S5;
+  blue  := S1 + S2 + S4;
+  detected := S4;  // chosen target A then B (green and blue)
+end

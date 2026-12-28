@@ -1,0 +1,58 @@
+model,test,total,passed,false_positive,false_negative,invalid,preparation_errors,solver_errors
+dna_detector,transitions,15,15,0,0,0,0,0
+dna_detector,sequences,195,195,0,0,0,0,0
+dna_detector,slot checks,510,510,0,0,0,0,0
+dna_detector,retention,5,5,0,0,0,0,0
+dna_detector,retention samples,15005,15005,0,0,0,0,0
+dna_detector,amplitude,62,54,0,4,0,0,0
+dna_detector,width,18,12,0,3,0,0,0
+dna_detector,offset,122,122,0,0,0,0,0
+dna_detector,kinetic 0,2,2,0,0,0,0,0
+dna_detector,kinetic 0.05,200,200,0,0,0,0,0
+dna_detector,kinetic 0.1,200,200,0,0,0,0,0
+dna_detector,kinetic 0.2,200,200,0,0,0,0,0
+dna_detector,kinetic 0.3,200,200,0,0,0,0,0
+manual_detector,transitions,15,15,0,0,0,0,0
+manual_detector,sequences,195,195,0,0,0,0,0
+manual_detector,slot checks,510,510,0,0,0,0,0
+manual_detector,retention,5,5,0,0,0,0,0
+manual_detector,retention samples,15005,15005,0,0,0,0,0
+manual_detector,amplitude,62,30,0,16,0,0,0
+manual_detector,width,18,10,0,4,0,0,0
+manual_detector,offset,122,32,0,45,0,0,0
+manual_detector,clock 0.25,2,2,0,0,0,0,0
+manual_detector,clock 0.5,2,2,0,0,0,0,0
+manual_detector,clock 0.75,2,2,0,0,0,0,0
+manual_detector,clock 1,2,2,0,0,0,0,0
+manual_detector,clock 1.25,2,2,0,0,0,0,0
+manual_detector,clock 1.5,2,2,0,0,0,0,0
+manual_detector,clock 2,2,0,0,1,0,0,0
+manual_detector,clock 3,2,0,0,1,0,0,0
+manual_detector,clock 4,2,0,0,1,0,0,0
+manual_detector,kinetic 0,2,2,0,0,0,0,0
+manual_detector,kinetic 0.05,200,200,0,0,0,0,0
+manual_detector,kinetic 0.1,200,177,0,10,0,0,0
+manual_detector,kinetic 0.2,200,134,0,30,0,0,0
+manual_detector,kinetic 0.3,200,120,0,40,0,0,0
+evolved_detector,transitions,15,15,0,0,0,0,0
+evolved_detector,sequences,195,195,0,0,0,0,0
+evolved_detector,slot checks,510,510,0,0,0,0,0
+evolved_detector,retention,5,5,0,0,0,0,0
+evolved_detector,retention samples,15005,15005,0,0,0,0,0
+evolved_detector,amplitude,62,39,0,13,0,0,0
+evolved_detector,width,18,10,0,4,0,0,0
+evolved_detector,offset,122,36,0,43,0,0,0
+evolved_detector,clock 0.25,2,2,0,0,0,0,0
+evolved_detector,clock 0.5,2,2,0,0,0,0,0
+evolved_detector,clock 0.75,2,2,0,0,0,0,0
+evolved_detector,clock 1,2,2,0,0,0,0,0
+evolved_detector,clock 1.25,2,2,0,0,0,0,0
+evolved_detector,clock 1.5,2,2,0,0,0,0,0
+evolved_detector,clock 2,2,0,0,1,0,0,0
+evolved_detector,clock 3,2,0,0,1,0,0,0
+evolved_detector,clock 4,2,0,0,1,0,0,0
+evolved_detector,kinetic 0,2,2,0,0,0,0,0
+evolved_detector,kinetic 0.05,200,200,0,0,0,0,0
+evolved_detector,kinetic 0.1,200,200,0,0,0,0,0
+evolved_detector,kinetic 0.2,200,190,0,5,0,0,0
+evolved_detector,kinetic 0.3,200,169,0,17,0,0,0

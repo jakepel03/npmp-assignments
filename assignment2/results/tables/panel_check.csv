@@ -1,0 +1,6 @@
+seed,eligible,old_index,new_index,perfect20,perfect100,ties100,old_score100,new_score100,old_pass800,new_pass800,old_errors,new_errors,nominal_pass
+seed_21002,80,3,3,6,2,2,100,100,767,767,1,1,True
+seed_21003,80,18,22,6,0,3,98,99,762,761,0,1,True
+seed_21004,78,15,15,3,1,1,100,100,770,770,0,0,True
+seed_21005,81,22,47,4,0,1,98,99,760,765,0,0,True
+seed_21006,78,0,23,5,1,1,99,100,757,771,0,0,True

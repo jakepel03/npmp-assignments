@@ -1,0 +1,98 @@
+{
+  "gene_mask": [
+    1,
+    1
+  ],
+  "genes": {
+    "X1": [
+      "AND",
+      [
+        "ACTIVATE",
+        "qA"
+      ],
+      [
+        "ACTIVATE",
+        "B"
+      ]
+    ],
+    "X2": [
+      "AND",
+      [
+        "ACTIVATE",
+        "qB"
+      ],
+      [
+        "ACTIVATE",
+        "A"
+      ]
+    ],
+    "dA": [
+      "OR",
+      [
+        "ACTIVATE",
+        "qA"
+      ],
+      [
+        "AND",
+        [
+          "ACTIVATE",
+          "A"
+        ],
+        [
+          "ACTIVATE",
+          "qcB"
+        ]
+      ]
+    ],
+    "dB": [
+      "OR",
+      [
+        "ACTIVATE",
+        "qB"
+      ],
+      [
+        "AND",
+        [
+          "OR",
+          [
+            "ACTIVATE",
+            "B"
+          ],
+          [
+            "ACTIVATE",
+            "B"
+          ]
+        ],
+        [
+          "ACTIVATE",
+          "qcA"
+        ]
+      ]
+    ],
+    "dDone": [
+      "OR",
+      [
+        "ACTIVATE",
+        "qDone"
+      ],
+      [
+        "OR",
+        [
+          "ACTIVATE",
+          "X1"
+        ],
+        [
+          "ACTIVATE",
+          "X2"
+        ]
+      ]
+    ]
+  },
+  "parameters": {
+    "K_activation": 0.8746123145295485,
+    "K_input": 0.5,
+    "K_repression": 0.9405107490412559,
+    "drive": 3.5671716502201254,
+    "gateTime": 100.0
+  }
+}
